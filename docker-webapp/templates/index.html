@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docker Web App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <div class="badge">CONTAINER RUNNING</div>
+    <h1>Hello, Docker! 🐳</h1>
+    <p>Your Flask web application is running inside a Docker container.</p>
+    <a href="/health">Check app health</a>
+  </main>
+</body>
+</html>
